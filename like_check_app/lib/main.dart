@@ -11,26 +11,22 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
+      theme: ThemeData(primarySwatch: Colors.blue),
       home: MyHomePage(),
     );
   }
 }
 
-
 class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key});
 
   @override
-  State createState() => MyHomePageState(); 
+  State createState() => MyHomePageState();
 }
 
-class MyHomePageState extends State <MyHomePage> {
-
+class MyHomePageState extends State<MyHomePage> {
   var isLiked = false;
-  void changeLike(){
+  void changeLike() {
     setState(() {
       isLiked = !isLiked;
     });
@@ -40,19 +36,17 @@ class MyHomePageState extends State <MyHomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Like Checker',
+        title: Text(
+          'Like Checker',
           style: TextStyle(
             color: Colors.yellow,
             fontSize: 23.0,
             fontWeight: FontWeight.bold,
-
-
           ),
         ),
         backgroundColor: Colors.blue,
         //centerTitle: true,
       ),
-
 
       body: Center(
         child: Column(
@@ -74,8 +68,6 @@ class MyHomePageState extends State <MyHomePage> {
           ],
         ),
       ),
-
-
     );
   }
 }
