@@ -17,6 +17,6 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 
 <p align="center">
-  <img src="assets/ss1.jpg" alt="App UI" width="300"/>
-  <img src="assets/ss2.jpg" alt="App UI" width="300"/>
+  <img src="assets/ss1.png" alt="App UI" width="300"/>
+  <img src="assets/ss2.png" alt="App UI" width="300"/>
 </p>
